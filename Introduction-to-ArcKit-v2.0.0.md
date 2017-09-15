@@ -41,7 +41,7 @@ If you need to accurately detect the difference between car trips, train trips, 
 
 You can also check local coverage by fetching a transport types classifier for a desired coordinate and check the classifier’s _completenessScore_ property. In practice, a completeness score above 0.2 (20%) is enough to expect usable results. Arc App currently uses a threshold of 0.15 (15%) before engaging the local transport classifier. 
 
-More Documentation Coming Soon!
+## More Documentation Coming Soon!
 
 I’m still in the process of writing up the API docs and more details on different classifier usage patterns. But if there’s anything I’ve missed out so far that you want to know, please do ask!
 
