@@ -46,4 +46,5 @@ More Documentation Coming Soon!
 I’m still in the process of writing up the API docs and more details on different classifier usage patterns. But if there’s anything I’ve missed out so far that you want to know, please do ask!
 
 Thanks :D
+
 Matt
