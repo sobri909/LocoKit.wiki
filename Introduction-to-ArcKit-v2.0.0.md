@@ -31,7 +31,7 @@ The classifier init method will attempt to get activity type ML models from ArcK
 You can then attempt to create a classifier again a moment later (eg when the next LocomotionSample arrives), and most likely will get a result, now that the local ML models cache is ready.
 
 ## Transport Classifier Availability
-Classifying transport types (car, train, bus, etc) requires local knowledge. ArcKit’s models have comprehensive transport type knowledge for many major cities around the world and is constantly expanding, but it is not universal. 
+Classifying transport types (car, train, bus, etc) requires local knowledge. ArcKit’s models have comprehensive transport type knowledge for many major cities around the world and are constantly expanding, but it is not universal. 
 
 If you need to accurately detect the difference between car trips, train trips, bus trips, etc, in a specific city or geographic region, you will want to check the current coverage maps. 
 
