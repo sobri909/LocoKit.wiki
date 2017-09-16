@@ -35,7 +35,7 @@ Classifying transport types (car, train, bus, etc) requires local knowledge. Arc
 
 If you need to accurately detect the difference between car trips, train trips, bus trips, etc, in a specific city or geographic region, you will want to check the current coverage maps. 
 
-* [Europe coverage map](http://arc-web.herokuapp.com/coverage/transport#4/48.89/16.13)
+* [Europe coverage map](http://arc-web.herokuapp.com/coverage/transport#4/46.43/10.77)
 * [North America coverage map](http://arc-web.herokuapp.com/coverage/transport#4/38.85/-97.45)
 * [East & Southeast Asia coverage map](http://arc-web.herokuapp.com/coverage/transport#4/24.40/116.12)
 
